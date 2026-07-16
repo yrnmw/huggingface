@@ -18,4 +18,4 @@ RUN chmod 777 /data
 EXPOSE 9001
 
 # 启动
-CMD ["./rustfs \/data"]
+CMD ["sh", "-c", "./rustfs \/data"]
